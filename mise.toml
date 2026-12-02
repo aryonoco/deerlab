@@ -20,5 +20,5 @@ restic = "0.20.0"
 # this machine hashes when a run from it writes a seed, as `just bootstrap
 # svc1` does for Syncthing's login.
 "pipx:ansible" = { version = "14.6.0", uvx_args = "--with-executables-from ansible-core --with paramiko --with passlib --with bcrypt==4.3.0" }
-"pipx:ansible-lint" = { version = "26.11.0", uvx_args = "--with passlib" }
+"pipx:ansible-lint" = { version = "26.11.1", uvx_args = "--with passlib" }
 "pipx:yamllint" = "1.38.0"
