@@ -76,7 +76,7 @@ jobs:
       PR_BASE: ${{ github.event.pull_request.base.sha }}
       # Renovate bumps these through renovate.json's regex manager.
       LAB_DEBIAN_IMAGE: docker.io/library/debian:13@sha256:4c25275446ca371766b8b093c696782eabce06263fccacb8d5d813b3dc44b308
-      LAB_RCLONE_IMAGE: docker.io/rclone/rclone:1.75.2@sha256:2687085f718d3c628f7fdfb77c52a1d344332aed543110bb88088f2c70d43eb5
+      LAB_RCLONE_IMAGE: docker.io/rclone/rclone:1.76.0@sha256:7cbeec24a44f206067597c0368be4de90ae19a64d5113c7d1938bd737a81e466
       LAB_CADDY_IMAGE: docker.io/library/caddy:2.11.9@sha256:0c2243efcf437ab7f7a978f1027fcf0d4f9be8a75df27b1b3fbc5dbe0ffa8cf0
       LAB_DNSDIST_IMAGE: docker.io/powerdns/dnsdist-21:2.1.4@sha256:ec1347acec79e331b70516ca34a97f19f9f7e193fdd0010431278a9c21817d23
     steps:
