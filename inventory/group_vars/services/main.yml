@@ -1485,7 +1485,7 @@ podman_services:
     uid: 2010
     # The official image. Its releases are unsigned, so this digest is the
     # only integrity anchor.
-    image: docker.io/syncthing/syncthing:2.1.7@sha256:2b71da7c0d0a91a6ae5285ad079226fecc0a365d08b27720e1f7037b018f7546
+    image: docker.io/syncthing/syncthing:2.2.0@sha256:49a99e4b6c1304ecd7b726a0fc04c6481a51aa47b5b1cecfb7b595f2ef4f9078
     # Any uid works once the volumes are its own (:U below). With a non-root
     # user the image's entry script runs Syncthing directly; its root-only
     # steps (setcap, su-exec) never run.
