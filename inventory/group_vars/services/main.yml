@@ -605,7 +605,7 @@ podman_services:
 
   baikal:
     uid: 2003
-    image: ghcr.io/divbast/baikal:0.13.1@sha256:710cb294fa4f33de3a0ca364164f0ac148e10dfb9b1abe56991e7b3a692e83ee
+    image: ghcr.io/divbast/baikal:0.13.1@sha256:c97ab0b71947c3c2fe29d7b1e6f224c07576464195f28dc1d6b60ef6412f8d0b
     # Pinned rather than inherited from the image's own USER, so an image that
     # changed it fails to start instead of silently re-chowning the volume.
     user: 65532
