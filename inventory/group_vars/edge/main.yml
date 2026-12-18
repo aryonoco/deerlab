@@ -861,7 +861,7 @@ podman_services:
   # link to the edge: on svc1 every byte would also cross the tailnet hop.
   librespeed:
     uid: 2002
-    image: ghcr.io/divbast/librespeed:6.3.2@sha256:eacae86cf76255bdad2db354498cb609302b094f8dbbe663ff0c228a2a3a462f
+    image: ghcr.io/divbast/librespeed:6.3.3@sha256:03236dc4c771d8af0c3b2f36c30628cc2134fc26e5e05a72c5f5d949b1ba83e4
     # The image's own nonroot user, pinned rather than inherited, as Baikal's.
     # The image has no shell and runs FrankenPHP directly, configured at each
     # start by the environment below; nothing is mounted into it.
