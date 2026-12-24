@@ -1159,7 +1159,7 @@ podman_services:
     # browser. Docker Hub, not ghcr.io: ghcr.io deletes RSSHub builds after 30
     # days, which would break a rebuild or a revert. RSSHub builds daily from
     # master and has no releases, so the dated tag is the version.
-    image: docker.io/diygod/rsshub:chromium-bundled-2026-12-20@sha256:59bdd350d84ca73abd6716655e554c18e57ef291e68851d636145d0226e13483
+    image: docker.io/diygod/rsshub:chromium-bundled-2026-12-21@sha256:5fce5eaffeaa171372261e44bbfaade211c167f57f606578563d856f36211746
     # The image sets no USER, so it would run as root. Any uid works, since
     # nothing is mounted; this is the image's own node user.
     user: 1000
