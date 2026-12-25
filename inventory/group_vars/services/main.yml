@@ -1647,7 +1647,7 @@ podman_services:
     # The official image: one static binary on scratch, with no shell, no
     # /etc/passwd and no USER. Docker Hub records push times, so Renovate's
     # three-day wait applies.
-    image: docker.io/sigoden/dufs:v0.47.0@sha256:e5152c04e41d5a9d785546278b632bf035c8a08c52d7e8d35f4b59681f5ff35a
+    image: docker.io/sigoden/dufs:v0.48.0@sha256:edaa694b073a502b040d2c6cb5ba3aa2115c385ea42baf4f1a24c1c707ec082d
     # The image has no USER, so without both the container runs as uid 0 with
     # gid 0. 65532 owns the volume through :U, below.
     user: 65532
