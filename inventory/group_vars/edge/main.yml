@@ -998,7 +998,7 @@ podman_services:
   syncthing-edge-haproxy:
     uid: 2003
     # Docker Hub's official image, digest-pinned.
-    image: docker.io/library/haproxy:3.5.1-alpine@sha256:41d4b184a81d499ecd2fbb5cd3e268a7c93d7c0a4398c26133e1efada4766cd4
+    image: docker.io/library/haproxy:3.5.2-alpine@sha256:18fa3042158162bc4864a6bd2a2f21e39eb3f3bf612ecc0733c9727c05aff3ca
     # The image's own haproxy user, pinned numerically (measured: 99:99), so
     # an image that changed it cannot run as another uid unnoticed.
     user: 99
